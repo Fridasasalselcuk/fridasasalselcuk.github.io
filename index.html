@@ -1,24 +1,175 @@
+
 <!DOCTYPE html>
 <html lang="tr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Frida Şaşal Su Selçuk - Damacana gel al, eve teslim ve Pirsu bardak su.">
-<title>Frida Şaşal Su Selçuk</title>
+<meta name="description" content="Dumanoğlu Ticaret - Frida Şaşal Su Selçuk. Damacana gel-al, eve teslim ve Pirsu bardak su.">
+<title>Frida Şaşal Su Selçuk | Dumanoğlu Ticaret</title>
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f5f9ff;color:#12315d}.wrap{max-width:1100px;margin:auto;padding:0 18px}.top{background:#063b91;color:#fff;text-align:center;padding:9px;font-size:14px}.nav{background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 2px 12px #12315d22}.navin{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}.logo{width:175px;height:auto;display:block}.links{display:flex;gap:22px;align-items:center}.links a{text-decoration:none;color:#063b91;font-weight:700}.btn{display:inline-block;text-decoration:none;background:#e51f73;color:#fff;padding:14px 22px;border-radius:30px;font-weight:800;box-shadow:0 6px 15px #e51f7333}.hero{background:linear-gradient(135deg,#eaf6ff,#fff);padding:70px 0 55px;overflow:hidden}.heroGrid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}.hero h1{font-size:clamp(38px,6vw,66px);line-height:1.02;margin:0 0 18px;color:#063b91}.hero h1 span{color:#e51f73}.hero p{font-size:20px;line-height:1.6;margin:0 0 25px;color:#385477}.heroCard{background:#fff;border-radius:28px;padding:28px;box-shadow:0 15px 45px #063b911f;border:1px solid #dcecff}.heroCard .price{font-size:58px;font-weight:900;color:#e51f73;line-height:1}.heroCard small{color:#526b89}.section{padding:65px 0}.title{text-align:center;margin-bottom:35px}.title h2{font-size:36px;margin:0 0 10px;color:#063b91}.title p{margin:0;color:#60738e}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:#fff;border-radius:22px;padding:28px;box-shadow:0 10px 35px #12315d12;border:1px solid #e2edfa}.card h3{margin:0 0 12px;color:#063b91;font-size:22px}.price2{font-size:43px;font-weight:900;color:#e51f73;margin:8px 0 12px}.card p{color:#60738e;line-height:1.55}.notice{margin-top:25px;text-align:center;background:#eaf5ff;border-radius:16px;padding:15px;font-weight:700;color:#063b91}.contact{background:#063b91;color:#fff}.contact .title h2,.contact .title p{color:#fff}.contactGrid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.contactBox{background:#ffffff12;border:1px solid #ffffff2b;border-radius:20px;padding:25px}.contactBox h3{margin-top:0}.contactBox a{color:#fff}.footer{background:#04285f;color:#dceaff;text-align:center;padding:22px}.mobile{display:none}.floating{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;padding:15px 20px;border-radius:35px;text-decoration:none;font-weight:800;z-index:20;box-shadow:0 8px 25px #0003}@media(max-width:800px){.links{display:none}.mobile{display:inline}.hero{padding-top:45px}.heroGrid,.contactGrid{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.navin{min-height:72px}.logo{width:150px}.heroCard{max-width:430px;margin:auto}.section{padding:50px 0}.title h2{font-size:30px}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f5f9ff;color:#12315d}
+.wrap{max-width:1100px;margin:auto;padding:0 18px}
+.top{background:#063b91;color:white;text-align:center;padding:10px;font-size:14px}
+.nav{background:white;position:sticky;top:0;z-index:10;box-shadow:0 2px 12px #12315d22}
+.navin{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{width:175px;height:auto;display:block}
+.links{display:flex;gap:22px;align-items:center}
+.links a{text-decoration:none;color:#063b91;font-weight:bold}
+.btn{display:inline-block;text-decoration:none;background:#e51f73;color:white;padding:14px 22px;border-radius:30px;font-weight:800}
+.hero{background:linear-gradient(135deg,#eaf6ff,#fff);padding:70px 0 55px}
+.heroGrid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(38px,6vw,66px);line-height:1.02;margin:0 0 18px;color:#063b91}
+.hero h1 span{color:#e51f73}
+.hero p{font-size:20px;line-height:1.6;color:#385477}
+.heroCard{background:white;border-radius:28px;padding:28px;box-shadow:0 15px 45px #063b911f;border:1px solid #dcecff}
+.heroCard .price{font-size:52px;font-weight:900;color:#e51f73;line-height:1.2;margin:5px 0 15px}
+.heroCard small{color:#526b89;font-weight:bold}
+.section{padding:65px 0}
+.title{text-align:center;margin-bottom:35px}
+.title h2{font-size:36px;margin:0 0 10px;color:#063b91}
+.title p{color:#60738e}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:white;border-radius:22px;padding:28px;box-shadow:0 10px 35px #12315d12;border:1px solid #e2edfa}
+.card h3{color:#063b91;font-size:22px}
+.price2{font-size:43px;font-weight:900;color:#e51f73;margin:8px 0 12px}
+.card p{color:#60738e;line-height:1.55}
+.notice{margin-top:25px;text-align:center;background:#eaf5ff;border-radius:16px;padding:15px;font-weight:bold;color:#063b91}
+.contact{background:#063b91;color:white}
+.contact .title h2,.contact .title p{color:white}
+.contactGrid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.contactBox{background:#ffffff12;border:1px solid #ffffff2b;border-radius:20px;padding:25px}
+.contactBox a{color:white}
+.footer{background:#04285f;color:#dceaff;text-align:center;padding:22px}
+.mobile{display:none}
+.floating{position:fixed;right:18px;bottom:18px;background:#25d366;color:white;padding:15px 20px;border-radius:35px;text-decoration:none;font-weight:800;z-index:20}
+@media(max-width:800px){
+.links{display:none}
+.mobile{display:inline}
+.hero{padding-top:45px}
+.heroGrid,.contactGrid{grid-template-columns:1fr}
+.cards{grid-template-columns:1fr}
+.navin{min-height:72px}
+.logo{width:150px}
+.heroCard{max-width:430px;margin:auto}
+.section{padding:50px 0}
+.title h2{font-size:30px}
+}
 </style>
 </head>
 <body>
-<div class="top">Frida Şaşal Su Selçuk • Doğal Kaynak Suyu</div>
-<nav class="nav"><div class="wrap navin">
-<a href="#anasayfa"><img class="logo" src="https://fridasasal.com/assets/img/bg/frida_sasal.png" alt="Frida Şaşal Doğal Kaynak Suyu"></a>
-<div class="links"><a href="#fiyatlar">Fiyatlar</a><a href="#iletisim">İletişim</a><a class="btn" href="https://wa.me/905416018272?text=Merhaba%20Frida%20Şaşal%20Su%20siparişi%20vermek%20istiyorum." target="_blank">WhatsApp Sipariş</a></div>
-<div class="mobile"><a class="btn" href="https://wa.me/905416018272?text=Merhaba%20Frida%20Şaşal%20Su%20siparişi%20vermek%20istiyorum." target="_blank">WhatsApp</a></div>
-</div></nav>
-<section class="hero" id="anasayfa"><div class="wrap heroGrid"><div><h1>Temiz su,<br><span>sağlıklı yaşam.</span></h1><p>Selçuk'ta Frida Şaşal Doğal Kaynak Suyu. Damacana suyu gel-al veya eve teslim seçenekleriyle, Pirsu bardak su ile yanınızdayız.</p><a class="btn" href="#fiyatlar">Fiyatları Gör</a></div><div class="heroCard"><small>DAMACANA GEL AL</small><div class="price">85 TL</div><hr><small>EVE TESLİMAT</small><div class="price">110 TL</div><p style="margin-bottom:0"></p></div></div></section>
-<section class="section" id="fiyatlar"><div class="wrap"><div class="title"><h2>Güncel Fiyatlarımız</h2><p>Frida Şaşal Su Selçuk</p></div><div class="cards"><div class="card"><h3>19 L Damacana</h3><div class="price2">95 TL</div><p><b>Gel Al Fiyatı</b><br></p></div><div class="card"><h3>19 L Damacana</h3><div class="price2">130 TL</div><p><b>Eve Teslim</b><br>Selçuk içi siparişler için WhatsApp'tan konumunuzu gönderebilirsiniz.</p></div><div class="card"><h3>Pirsu Bardak Su</h3><div class="price2">180 TL</div><p>Toplu kullanım, iş yeri ve etkinlikler için bardak su.</p></div></div><div class="notice">Sipariş vermek için WhatsApp butonuna dokunun ve konumunuzu gönderin.</div></div></section>
-<section class="section contact" id="iletisim"><div class="wrap"><div class="title"><h2>Bize Ulaşın</h2><p>Frida Şaşal Su Selçuk</p></div><div class="contactGrid"><div class="contactBox"><h3>Adres</h3><p>Atatürk Mahallesi<br>1034 Sokak No: 2B<br>Selçuk / İzmir</p></div><div class="contactBox"><h3>Telefon & WhatsApp</h3><p><a href="tel:+905416018272">0541 601 82 72</a></p><a class="btn" href="https://wa.me/905416018272?text=Merhaba%20Frida%20Şaşal%20Su%20siparişi%20vermek%20istiyorum." target="_blank">WhatsApp'tan Sipariş Ver</a></div></div></div></section>
-<footer class="footer">© 2026 Frida Şaşal Su Selçuk • Doğal Kaynak Suyu</footer>
-<a class="floating" href="https://wa.me/905416018272?text=Merhaba%20Frida%20Şaşal%20Su%20siparişi%20vermek%20istiyorum." target="_blank">💬 WhatsApp</a>
+
+<div class="top">
+Dumanoğlu Ticaret • Frida Şaşal Su Selçuk • Doğal Kaynak Suyu
+</div>
+
+<nav class="nav">
+<div class="wrap navin">
+<a href="#anasayfa">
+<img class="logo" src="https://fridasasal.com/assets/img/bg/frida_sasal.png" alt="Frida Şaşal Su">
+</a>
+<div class="links">
+<a href="#fiyatlar">Fiyatlar</a>
+<a href="#iletisim">İletişim</a>
+<a class="btn" href="https://wa.me/905416018272" target="_blank">WhatsApp Sipariş</a>
+</div>
+<div class="mobile">
+<a class="btn" href="https://wa.me/905416018272" target="_blank">WhatsApp</a>
+</div>
+</div>
+</nav>
+
+<section class="hero" id="anasayfa">
+<div class="wrap heroGrid">
+<div>
+<h1>Temiz su,<br><span>sağlıklı yaşam.</span></h1>
+<p>Selçuk'ta Frida Şaşal Doğal Kaynak Suyu. Damacana suyu gel-al veya eve teslim seçenekleriyle, Pirsu bardak su ile yanınızdayız.</p>
+<a class="btn" href="#fiyatlar">Fiyatları Gör</a>
+</div>
+
+<div class="heroCard">
+<small>DAMACANA GEL-AL</small>
+<div class="price">95 TL</div>
+<hr>
+<small>EVE TESLİMAT</small>
+<div class="price">130 TL</div>
+<hr>
+<small>PİRSU BARDAK SU</small>
+<div class="price">180 TL</div>
+</div>
+</div>
+</section>
+
+<section class="section" id="fiyatlar">
+<div class="wrap">
+<div class="title">
+<h2>Güncel Fiyatlarımız</h2>
+<p>Frida Şaşal Su • Dumanoğlu Ticaret</p>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>19 L Damacana</h3>
+<div class="price2">95 TL</div>
+<p><b>Gel-Al Fiyatı</b></p>
+</div>
+
+<div class="card">
+<h3>19 L Damacana</h3>
+<div class="price2">130 TL</div>
+<p><b>Eve Teslim</b><br>
+Selçuk içi siparişler için WhatsApp'tan konumunuzu gönderebilirsiniz.</p>
+</div>
+
+<div class="card">
+<h3>Pirsu Bardak Su</h3>
+<div class="price2">180 TL</div>
+<p>Toplu kullanım, iş yeri ve etkinlikler için bardak su.</p>
+</div>
+
+</div>
+
+<div class="notice">
+Sipariş vermek için WhatsApp butonuna dokunun ve konumunuzu gönderin.
+</div>
+</div>
+</section>
+
+<section class="section contact" id="iletisim">
+<div class="wrap">
+<div class="title">
+<h2>Bize Ulaşın</h2>
+<p>Dumanoğlu Ticaret • Frida Şaşal Su Selçuk</p>
+</div>
+
+<div class="contactGrid">
+<div class="contactBox">
+<h3>Adres</h3>
+<p>Atatürk Mahallesi<br>
+1034 Sokak No: 2B<br>
+Selçuk / İzmir</p>
+</div>
+
+<div class="contactBox">
+<h3>Telefon &amp; WhatsApp</h3>
+<p><a href="tel:+905416018272">0541 601 82 72</a></p>
+<a class="btn" href="https://wa.me/905416018272" target="_blank">WhatsApp'tan Sipariş Ver</a>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="footer">
+© 2026 Dumanoğlu Ticaret • Frida Şaşal Su Selçuk • Doğal Kaynak Suyu
+</footer>
+
+<a class="floating" href="https://wa.me/905416018272" target="_blank">
+WhatsApp Sipariş
+</a>
+
+</body>
+</html>
+işi%20vermek%20istiyorum." target="_blank">💬 WhatsApp</a>
 </body></html>
